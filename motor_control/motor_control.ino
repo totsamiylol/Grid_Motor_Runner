@@ -24,9 +24,9 @@ long stepDelay = 600;
 
 // ================= FIELD PARAMETERS =================
 
-// Total available travel in steps (FULL width)
-long fieldStepsX = 800;
-long fieldStepsY = 800;
+// Total available travel in steps (each direction)
+long fieldStepsX = 750;
+long fieldStepsY = 750;
 
 // ================= POSITION VARIABLES =================
 
