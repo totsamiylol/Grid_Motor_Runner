@@ -1,0 +1,79 @@
+{
+  "N": 3,
+  "M": 3,
+  "power_range": [
+    20.0,
+    100.0
+  ],
+  "wavelength_range": [
+    470.0,
+    600.0
+  ],
+  "interval_seconds": 1.0,
+  "illumination_enabled": true,
+  "illumination_on_seconds": 3.0,
+  "disable_individual": false,
+  "skip_matrix_render": false,
+  "movement": {
+    "com_port": "COM4",
+    "baud": 115200,
+    "command_timeout_seconds": 5.0,
+    "dwell_seconds": 1.0,
+    "fieldStepsX": 700,
+    "fieldStepsY": 700,
+    "spacing": 10,
+    "path_mode": "row_major",
+    "stepDelay": 600,
+    "screenshot_enabled": false,
+    "screenshot_dir": "",
+    "autofocus_enabled": false,
+    "autofocus_delay_seconds": 5.0,
+    "z_stack_enabled": false,
+    "z_stack_screenshots": 1,
+    "z_stack_step_mcm": 1.0
+  },
+  "cells": [
+    [
+      {
+        "power_percent": 20.0,
+        "wavelength": 470.0
+      },
+      {
+        "power_percent": 60.0,
+        "wavelength": 470.0
+      },
+      {
+        "power_percent": 100.0,
+        "wavelength": 470.0
+      }
+    ],
+    [
+      {
+        "power_percent": 20.0,
+        "wavelength": 535.0
+      },
+      {
+        "power_percent": 60.0,
+        "wavelength": 535.0
+      },
+      {
+        "power_percent": 100.0,
+        "wavelength": 535.0
+      }
+    ],
+    [
+      {
+        "power_percent": 20.0,
+        "wavelength": 600.0
+      },
+      {
+        "power_percent": 60.0,
+        "wavelength": 600.0
+      },
+      {
+        "power_percent": 100.0,
+        "wavelength": 600.0
+      }
+    ]
+  ]
+}
